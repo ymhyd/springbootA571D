@@ -1,5 +1,3 @@
-# springbootA571D
-springbootA571D仓储管理系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
